@@ -24,28 +24,24 @@ This demo contains two R scripts:
 
 ```text
 scRNAseq-system-immunology-demo-2026103160/
-│
 ├── README.md
 ├── .gitignore
-│
 ├── scripts/
 │   ├── 01_create_seurat_object.R
 │   └── 02_qc_cluster_marker.R
-│
 ├── data/
 │   ├── raw/
+│   │   └── filtered_feature_bc_matrix/
 │   └── metadata/
-│
 ├── results/
 │   ├── objects/
 │   └── tables/
-│
 ├── figures/
 │   └── figure1/
-│
 └── docs/
     └── analysis_notes.md
 ```
+
 ## Input data
 
 The expected input data are 10X Genomics formatted files stored locally in:
