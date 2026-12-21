@@ -62,3 +62,31 @@ These parameters should be adjusted according to species, tissue source, sequenc
 For human data, mitochondrial genes usually start with MT-.
 
 For mouse data, mitochondrial genes usually start with mt-.
+## QC parameters
+
+- min.cells = 3
+- min.features = 200
+- nFeature_RNA > 200
+- nFeature_RNA < 6000
+- percent.mt < 15
+
+## Normalization and variable features
+
+- Normalization: NormalizeData()
+- Variable genes: 3000
+- Selection method: vst
+- Scaling: ScaleData()
+
+## Dimensional reduction and clustering
+
+- PCA dimensions: 50
+- Neighbors dimensions: 1:30
+- Clustering resolution: 0.5
+- UMAP dimensions: 1:30
+
+## Marker gene analysis
+
+- only.pos = TRUE
+- min.pct = 0.25
+- logfc.threshold = 0.25
+- 
